@@ -12,7 +12,7 @@ Dự án này chứa các mã nguồn, script và dữ liệu cần thiết cho 
     *   **Function**: Các hàm tự định nghĩa (User-defined Functions) phục vụ tính toán và xử lý dữ liệu.
     *   **Stored Procedure**: Các thủ tục lưu trữ để thực hiện các luồng công việc phức tạp.
     *   **Trigger**: Các trigger được định nghĩa để tự động hóa xử lý và đảm bảo toàn vẹn dữ liệu.
-    *   **Các trường hợp mất tính nhất quán**: Script mô phỏng các vấn đề tương tranh (Concurrency) gây mất tính nhất quán dữ liệu (như Dirty Read, Phantom Read, Lost Update...) và cách khắc phục.
+    *   **Các trường hợp mất tính nhất quán**: Script mô phỏng các vấn đề tương tranh (Concurrency) gây mất tính nhất quán dữ liệu (như Deadlock, Phantom Read, Lost Update, Non-repeatable) và cách khắc phục.
     *   **Tối ưu câu lệnh truy vấn & Index**: Các script đánh giá hiệu năng câu truy vấn trước và sau khi sử dụng Index, cùng các phương pháp tối ưu hóa khác.
 
 ## Hướng dẫn sử dụng
