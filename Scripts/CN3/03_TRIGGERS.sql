@@ -1,0 +1,17 @@
+-- CREATE TRIGGERS FOR CN3
+
+CREATE OR REPLACE TRIGGER CN3.trg_check_stock
+BEFORE INSERT OR UPDATE ON CN3.CTHD
+FOR EACH ROW
+DECLARE
+    v_solTonKho NUMBER;
+BEGIN
+    SELECT SOLUONG INTO v_solTonKho
+    FROM CN3.KHO_QUANLY
+    WHERE MASP = :NEW.MASP;
+
+    IF :NEW.SOLUONG > v_solTonKho THEN
+        RAISE_APPLICATION_ERROR(-20001, 'Số lượng sản phẩm vượt quá tồn kho tại chi nhánh.');
+    END IF;
+END;
+/

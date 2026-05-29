@@ -1,0 +1,343 @@
+--------------------------------------------------------
+--  File created - Saturday-May-17-2025   
+--------------------------------------------------------
+--------------------------------------------------------
+--  DDL for Table NHANVIEN
+--------------------------------------------------------
+
+  CREATE TABLE "CN1"."NHANVIEN" 
+   (	"MANV" VARCHAR2(10 BYTE), 
+	"MACN" VARCHAR2(10 BYTE), 
+	"TENNV" VARCHAR2(50 BYTE), 
+	"CHUCVU" VARCHAR2(50 BYTE), 
+	"SDT" VARCHAR2(20 BYTE), 
+	"GIOITINH" VARCHAR2(10 BYTE)
+   ) SEGMENT CREATION IMMEDIATE 
+  PCTFREE 10 PCTUSED 40 INITRANS 1 MAXTRANS 255 
+ NOCOMPRESS LOGGING
+  STORAGE(INITIAL 65536 NEXT 1048576 MINEXTENTS 1 MAXEXTENTS 2147483645
+  PCTINCREASE 0 FREELISTS 1 FREELIST GROUPS 1
+  BUFFER_POOL DEFAULT FLASH_CACHE DEFAULT CELL_FLASH_CACHE DEFAULT)
+  TABLESPACE "USERS" ;
+REM INSERTING into CN1.NHANVIEN
+SET DEFINE OFF;
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000114','CN01','Phạm Anh Hương','Nhân viên','0921302271','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000115','CN01','Nguyễn Anh Hương','Nhân viên','0955689855','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000116','CN01','Lê Anh Khánh','Quản lý','0919212579','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000117','CN01','Nguyễn Minh Khánh','Quản lý','0928654274','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000118','CN01','Đỗ Minh Hiền','Quản lý','0946093766','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000119','CN01','Đinh Quang Thanh','Nhân viên','0930436103','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000120','CN01','Đinh Quốc Kiên','Nhân viên','0926833934','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000121','CN01','Đinh Duy Khánh','Quản lý','0924985944','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000122','CN01','Nguyễn Đức Nhật','Nhân viên','0928500539','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000123','CN01','Dương Duy Hiền','Quản lý','0945772199','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000124','CN01','Ngô Linh Kiên','Nhân viên','0984225063','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000125','CN01','Dương Bảo Tâm','Quản lý','0935699410','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000126','CN01','Lê Quang Phúc','Nhân viên','0977817317','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000127','CN01','Phạm Anh Kiên','Quản lý','0953120818','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000128','CN01','Hồ Hoàng Lý','Quản lý','0976802556','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000129','CN01','Hồ Hải Thanh','Quản lý','0923241199','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000130','CN01','Nguyễn Hoàng Trang','Nhân viên','0929019128','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000131','CN01','Đỗ Ngọc Hoàng','Quản lý','0910405456','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000132','CN01','Đoàn Thị Tuấn','Quản lý','0966532491','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000133','CN01','Đinh Minh Tân','Nhân viên','0982675549','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000134','CN01','Ngô Thành Hiền','Quản lý','0935443118','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000135','CN01','Đỗ Ngọc Chí','Quản lý','0912825606','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000136','CN01','Đoàn Khoa Mỹ','Quản lý','0916141530','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000137','CN01','Đỗ Hoàng Tâm','Quản lý','0987834860','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000138','CN01','Phạm Phương Tân','Quản lý','0925377387','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000139','CN01','Đoàn Hoàng Phúc','Quản lý','0939163866','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000140','CN01','Đỗ Quang Khánh','Quản lý','0934706481','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000141','CN01','Nguyễn Linh Phúc','Nhân viên','0922547616','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000142','CN01','Hồ Thành Tâm','Nhân viên','0912172977','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000143','CN01','Hồ Linh Vân','Nhân viên','0958154823','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000144','CN01','Đỗ Thành Vân','Nhân viên','0981462111','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000145','CN01','Phạm Anh Tâm','Nhân viên','0946630903','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000146','CN01','Phạm Phương Đức','Quản lý','0931273843','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000147','CN01','Nguyễn Thị Vân','Nhân viên','0978498656','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000148','CN01','Trần Tùng Nguyên','Quản lý','0984184195','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000149','CN01','Đinh Linh Thảo','Quản lý','0927300952','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000150','CN01','Nguyễn Thành Kiên','Quản lý','0957868367','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000151','CN01','Ngô Văn Vân','Nhân viên','0993088800','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000152','CN01','Lê Mai Hồng','Quản lý','0960955383','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000153','CN01','Lê Tùng Hồng','Nhân viên','0913993575','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000154','CN01','Hồ Quốc Chí','Quản lý','0992987112','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000155','CN01','Ngô Hải Phúc','Quản lý','0949104003','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000156','CN01','Dương Hoàng Quý','Quản lý','0982849787','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000157','CN01','Hồ Anh Thảo','Quản lý','0914196860','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000158','CN01','Phạm Bảo Hiền','Nhân viên','0998197606','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000159','CN01','Lê Mai Hiền','Quản lý','0949033908','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000160','CN01','Đỗ Minh Sơn','Quản lý','0919210481','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000161','CN01','Phạm Văn Quân','Nhân viên','0984342590','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000162','CN01','Phạm Trung Quý','Nhân viên','0964461577','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000163','CN01','Nguyễn Văn Kiên','Nhân viên','0988342607','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000164','CN01','Đoàn Khoa Quý','Quản lý','0987835394','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000165','CN01','Đinh Quốc Tâm','Quản lý','0955223841','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000166','CN01','Đoàn Văn Đức','Quản lý','0996502245','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000167','CN01','Đinh Duy Hoàng','Quản lý','0984816465','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000168','CN01','Ngô Ngọc Tâm','Quản lý','0989551597','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000169','CN01','Phạm Thành Kim','Quản lý','0975042371','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000170','CN01','Đoàn Quốc Tuấn','Quản lý','0999505204','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000171','CN01','Phạm Đức Hồng','Quản lý','0959186342','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000172','CN01','Ngô Trung Mỹ','Quản lý','0988575149','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000173','CN01','Dương Anh Thanh','Quản lý','0950823442','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000174','CN01','Dương Bảo Hiền','Quản lý','0985512838','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000175','CN01','Lê Quang Tuấn','Quản lý','0936696487','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000176','CN01','Đoàn Quốc Nhật','Nhân viên','0950750952','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000177','CN01','Phạm Bảo Thảo','Nhân viên','0954526276','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000178','CN01','Dương Văn Khuê','Nhân viên','0981976696','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000179','CN01','Trần Lan Chí','Quản lý','0979412503','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000180','CN01','Đinh Hoàng Thanh','Nhân viên','0937277728','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000181','CN01','Đinh Phương Thanh','Quản lý','0999232705','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000182','CN01','Phạm Thị Khánh','Nhân viên','0997618100','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000183','CN01','Đoàn Phương Thanh','Nhân viên','0950242353','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000184','CN01','Hồ Hải Hiền','Quản lý','0915032606','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000185','CN01','Nguyễn Duy Bích','Nhân viên','0965103166','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000186','CN01','Dương Quốc Lý','Nhân viên','0923030254','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000187','CN01','Đỗ Thị Quý','Nhân viên','0964566188','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000188','CN01','Dương Minh Quân','Quản lý','0948189646','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000189','CN01','Lê Anh Trang','Quản lý','0989924774','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000190','CN01','Phạm Linh Hương','Quản lý','0920094267','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000191','CN01','Hồ Thị Thảo','Nhân viên','0960636010','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000192','CN01','Trần Hải Hiền','Nhân viên','0948030562','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000193','CN01','Nguyễn Hải Nguyên','Quản lý','0983344183','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000194','CN01','Đỗ Đức Tuấn','Quản lý','0946454812','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000195','CN01','Ngô Minh Hoàng','Quản lý','0941194900','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000196','CN01','Lê Thị Thanh','Nhân viên','0955951145','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000197','CN01','Trần Quang Tân','Quản lý','0923819655','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000198','CN01','Đinh Đức Vân','Nhân viên','0927939607','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000199','CN01','Dương Khoa Quân','Quản lý','0912615022','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000200','CN01','Ngô Minh Quân','Nhân viên','0935801764','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000201','CN01','Đoàn Thành Nguyên','Quản lý','0972685265','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000202','CN01','Đoàn Quốc Thảo','Nhân viên','0917493963','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000203','CN01','Đoàn Ngọc Tân','Nhân viên','0960288636','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000204','CN01','Hồ Quốc Trang','Nhân viên','0910502449','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000205','CN01','Phạm Duy Quân','Nhân viên','0918064500','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000206','CN01','Dương Thị Tuấn','Nhân viên','0954135164','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000207','CN01','Đinh Duy Đức','Nhân viên','0928395085','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000208','CN01','Lê Mai Thanh','Quản lý','0983892964','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000209','CN01','Ngô Minh Thảo','Nhân viên','0986773177','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000210','CN01','Lê Đức Hoàng','Quản lý','0952162483','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000211','CN01','Dương Lan Thảo','Quản lý','0927086291','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000212','CN01','Ngô Khoa Quý','Nhân viên','0978199492','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000213','CN01','Dương Quang Vân','Nhân viên','0934775761','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000214','CN01','Đinh Trung Phúc','Quản lý','0962228107','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000215','CN01','Đoàn Thị Kiên','Nhân viên','0970963127','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000216','CN01','Đoàn Tùng Nguyên','Quản lý','0976183642','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000217','CN01','Phạm Quang Đức','Nhân viên','0914699257','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000218','CN01','Ngô Thành Hồng','Nhân viên','0986174182','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000219','CN01','Trần Minh Tuấn','Nhân viên','0966342536','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000220','CN01','Nguyễn Lan Khuê','Quản lý','0997389628','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000221','CN01','Đinh Phương Sơn','Quản lý','0918307342','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000222','CN01','Đỗ Bảo Bích','Nhân viên','0990300381','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000223','CN01','Phạm Hải Hương','Quản lý','0980478931','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000224','CN01','Đỗ Thị Quân','Quản lý','0911971655','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000225','CN01','Phạm Văn Kiên','Nhân viên','0977068969','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000226','CN01','Dương Đức Chí','Quản lý','0968903716','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000227','CN01','Trần Thị Nguyên','Quản lý','0969878174','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000228','CN01','Dương Anh Nguyên','Quản lý','0991291441','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000229','CN01','Đỗ Anh Mỹ','Nhân viên','0950332127','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000230','CN01','Đoàn Bảo Tân','Quản lý','0937455196','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000231','CN01','Đinh Bảo Chí','Nhân viên','0935666457','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000232','CN01','Ngô Anh Đức','Quản lý','0930731504','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000233','CN01','Đỗ Bảo Nguyên','Quản lý','0946978267','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000234','CN01','Đoàn Lan Đức','Nhân viên','0975981969','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000235','CN01','Trần Mai Sơn','Quản lý','0985509563','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000236','CN01','Đoàn Trung Thảo','Quản lý','0987077964','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000237','CN01','Đoàn Đức Trang','Nhân viên','0964502957','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000238','CN01','Trần Quang Khánh','Nhân viên','0950429922','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000239','CN01','Đinh Linh Vân','Nhân viên','0937585990','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000240','CN01','Nguyễn Văn Phúc','Quản lý','0916646875','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000241','CN01','Trần Phương Sơn','Quản lý','0958593138','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000242','CN01','Nguyễn Thành Sơn','Nhân viên','0960392586','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000243','CN01','Nguyễn Thị Tân','Nhân viên','0920769542','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000244','CN01','Trần Thị Khánh','Nhân viên','0977372386','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000245','CN01','Trần Trung Hồng','Nhân viên','0995027023','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000246','CN01','Đoàn Thị Mỹ','Nhân viên','0922210661','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000247','CN01','Trần Quốc Tuấn','Nhân viên','0954587984','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000248','CN01','Nguyễn Quang Kim','Nhân viên','0952782635','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000249','CN01','Đỗ Quốc Quý','Quản lý','0911185304','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000250','CN01','Đinh Đức Nguyên','Nhân viên','0957531987','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000251','CN01','Đỗ Văn Đức','Nhân viên','0953641670','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000252','CN01','Hồ Bảo Thảo','Quản lý','0934501652','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000253','CN01','Hồ Bảo Trang','Quản lý','0918947648','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000254','CN01','Lê Hoàng Quân','Nhân viên','0994980045','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000255','CN01','Đoàn Duy Hương','Nhân viên','0970264885','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000256','CN01','Hồ Tùng Tuấn','Quản lý','0965587078','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000257','CN01','Đoàn Lan Hồng','Nhân viên','0942623145','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000258','CN01','Dương Văn Chí','Nhân viên','0994105920','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000259','CN01','Trần Văn Khuê','Quản lý','0964491316','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000260','CN01','Đỗ Hải Mỹ','Quản lý','0971681246','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000261','CN01','Trần Thành Mỹ','Quản lý','0959398608','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000262','CN01','Đinh Hoàng Phúc','Quản lý','0914329992','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000263','CN01','Đỗ Trung Hiền','Quản lý','0981692143','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000264','CN01','Đinh Thị Mỹ','Nhân viên','0947069063','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000265','CN01','Lê Minh Nhật','Nhân viên','0988420452','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000266','CN01','Phạm Minh Nhật','Quản lý','0985262689','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000267','CN01','Đoàn Tùng Khánh','Nhân viên','0996417521','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000268','CN01','Đoàn Hoàng Hồng','Nhân viên','0970315339','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000269','CN01','Đỗ Thành Nguyên','Quản lý','0960002990','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000270','CN01','Nguyễn Hải Đức','Quản lý','0919406064','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000271','CN01','Đỗ Bảo Tâm','Quản lý','0966012325','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000272','CN01','Đinh Thành Hiền','Nhân viên','0917505330','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000273','CN01','Dương Quang Khánh','Quản lý','0943337852','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000274','CN01','Nguyễn Mai Đức','Quản lý','0959646848','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000275','CN01','Đỗ Hải Tân','Quản lý','0936644397','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000276','CN01','Đoàn Ngọc Khuê','Nhân viên','0979398665','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000277','CN01','Ngô Quang Trang','Quản lý','0936205075','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000278','CN01','Dương Bảo Quân','Nhân viên','0967931227','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000279','CN01','Đoàn Bảo Quý','Quản lý','0918972262','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000280','CN01','Hồ Khoa Hiền','Nhân viên','0954039445','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000281','CN01','Đoàn Khoa Tâm','Nhân viên','0928647678','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000282','CN01','Đinh Ngọc Tâm','Quản lý','0940952922','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000283','CN01','Hồ Khoa Khuê','Quản lý','0996570725','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000284','CN01','Trần Thành Hiền','Quản lý','0923073718','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000285','CN01','Phạm Hoàng Thanh','Nhân viên','0980979498','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000286','CN01','Lê Phương Lý','Quản lý','0938839253','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000287','CN01','Đỗ Tùng Đức','Quản lý','0984686707','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000288','CN01','Đoàn Hoàng Hồng','Quản lý','0927522184','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000289','CN01','Nguyễn Quang Quân','Nhân viên','0915629553','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000290','CN01','Hồ Ngọc Chí','Quản lý','0935034054','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000291','CN01','Đoàn Minh Khuê','Nhân viên','0955926267','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000292','CN01','Hồ Bảo Sơn','Nhân viên','0954525454','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000293','CN01','Dương Bảo Trang','Quản lý','0930251329','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000294','CN01','Phạm Anh Sơn','Nhân viên','0966469777','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000295','CN01','Đinh Quang Khuê','Nhân viên','0993616536','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000296','CN01','Ngô Anh Tâm','Nhân viên','0999647122','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000297','CN01','Phạm Mai Bích','Nhân viên','0939068757','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000298','CN01','Hồ Quang Hồng','Nhân viên','0962160371','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000299','CN01','Lê Trung Mỹ','Quản lý','0951283013','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000300','CN01','Đoàn Khoa Hồng','Quản lý','0980321354','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000001','CN01','Đoàn Hải Thảo','Quản lý','0991367656','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000002','CN01','Dương Phương Tâm','Quản lý','0971672650','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000003','CN01','Lê Quang Tuấn','Nhân viên','0954630950','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000004','CN01','Đỗ Khoa Hương','Quản lý','0973344231','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000005','CN01','Trần Thị Quý','Quản lý','0944703244','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000006','CN01','Nguyễn Trung Kiên','Nhân viên','0943547724','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000007','CN01','Lê Tùng Chí','Nhân viên','0979060989','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000008','CN01','Dương Hoàng Nguyên','Nhân viên','0937158893','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000009','CN01','Đỗ Hoàng Khuê','Quản lý','0936987284','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000010','CN01','Dương Thị Đức','Nhân viên','0976503080','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000011','CN01','Lê Quang Đức','Nhân viên','0957653822','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000012','CN01','Nguyễn Phương Nguyên','Quản lý','0978904918','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000013','CN01','Lê Quốc Sơn','Quản lý','0997380899','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000014','CN01','Nguyễn Mai Lý','Quản lý','0933128707','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000015','CN01','Hồ Quang Nhật','Quản lý','0976363634','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000016','CN01','Trần Phương Nguyên','Quản lý','0993356228','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000017','CN01','Lê Quang Quý','Nhân viên','0931790062','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000018','CN01','Nguyễn Duy Khuê','Nhân viên','0931855253','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000019','CN01','Lê Khoa Bích','Nhân viên','0924174912','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000020','CN01','Đoàn Trung Mỹ','Quản lý','0940851165','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000021','CN01','Lê Bảo Nhật','Nhân viên','0989619020','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000022','CN01','Hồ Hoàng Quý','Quản lý','0997452712','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000023','CN01','Lê Thị Sơn','Quản lý','0912798979','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000024','CN01','Đỗ Trung Tâm','Quản lý','0981197343','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000025','CN01','Đinh Minh Nguyên','Nhân viên','0931312009','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000026','CN01','Lê Hoàng Hồng','Nhân viên','0965561829','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000027','CN01','Trần Duy Hương','Quản lý','0948444174','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000028','CN01','Lê Anh Vân','Nhân viên','0956741086','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000029','CN01','Trần Anh Trang','Nhân viên','0910592621','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000030','CN01','Trần Bảo Thảo','Quản lý','0912852888','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000031','CN01','Trần Trung Hoàng','Nhân viên','0994141175','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000032','CN01','Ngô Ngọc Khuê','Quản lý','0912346304','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000033','CN01','Đỗ Lan Sơn','Quản lý','0977975664','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000034','CN01','Phạm Thị Hiền','Nhân viên','0983446912','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000035','CN01','Lê Hải Tâm','Nhân viên','0948103685','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000036','CN01','Hồ Quốc Tâm','Nhân viên','0956382680','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000037','CN01','Phạm Khoa Khuê','Quản lý','0925612616','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000038','CN01','Ngô Tùng Quân','Nhân viên','0942672573','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000039','CN01','Dương Hải Tuấn','Quản lý','0923582186','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000040','CN01','Đinh Thành Kiên','Quản lý','0948624061','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000041','CN01','Phạm Quốc Hiền','Quản lý','0958124496','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000042','CN01','Ngô Khoa Nguyên','Nhân viên','0994868239','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000043','CN01','Đoàn Quang Tâm','Quản lý','0987093290','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000044','CN01','Trần Văn Vân','Quản lý','0978859720','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000045','CN01','Ngô Anh Hiền','Nhân viên','0954620976','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000046','CN01','Đoàn Lan Nhật','Nhân viên','0922071479','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000047','CN01','Dương Thị Đức','Quản lý','0940497983','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000048','CN01','Phạm Mai Thảo','Quản lý','0987196409','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000049','CN01','Nguyễn Văn Kiên','Nhân viên','0965142866','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000050','CN01','Trần Linh Bích','Nhân viên','0953522366','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000051','CN01','Nguyễn Anh Tân','Quản lý','0958685907','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000052','CN01','Nguyễn Tùng Trang','Nhân viên','0951475762','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000053','CN01','Trần Anh Tâm','Nhân viên','0989015336','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000054','CN01','Hồ Hoàng Nguyên','Quản lý','0919966920','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000055','CN01','Trần Minh Khánh','Quản lý','0990614905','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000056','CN01','Hồ Lan Tân','Nhân viên','0937891501','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000057','CN01','Đinh Thành Hương','Nhân viên','0931186298','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000058','CN01','Phạm Quốc Nguyên','Nhân viên','0978938696','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000059','CN01','Đỗ Khoa Nguyên','Nhân viên','0993688610','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000060','CN01','Ngô Minh Khánh','Nhân viên','0935891730','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000061','CN01','Đỗ Mai Kiên','Quản lý','0984616485','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000062','CN01','Dương Thị Vân','Nhân viên','0920727644','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000063','CN01','Trần Linh Mỹ','Nhân viên','0968708150','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000064','CN01','Đinh Hoàng Trang','Nhân viên','0981715611','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000065','CN01','Đinh Quốc Vân','Nhân viên','0966150113','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000066','CN01','Ngô Ngọc Quý','Quản lý','0944052291','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000067','CN01','Nguyễn Thị Thảo','Nhân viên','0977333471','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000068','CN01','Đinh Tùng Bích','Nhân viên','0931002737','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000069','CN01','Ngô Anh Bích','Quản lý','0943434929','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000070','CN01','Nguyễn Đức Phúc','Nhân viên','0946603248','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000071','CN01','Đỗ Thành Chí','Quản lý','0923359839','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000072','CN01','Đỗ Bảo Hồng','Nhân viên','0922471954','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000073','CN01','Đỗ Duy Quân','Quản lý','0939664147','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000074','CN01','Nguyễn Hải Lý','Quản lý','0960596634','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000075','CN01','Đoàn Mai Hiền','Quản lý','0952421939','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000076','CN01','Dương Phương Sơn','Quản lý','0983450922','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000077','CN01','Đinh Thành Mỹ','Quản lý','0973924819','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000078','CN01','Phạm Trung Tuấn','Quản lý','0984445919','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000079','CN01','Dương Minh Lý','Quản lý','0954207727','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000080','CN01','Đoàn Hải Nhật','Quản lý','0971491237','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000081','CN01','Hồ Đức Tâm','Nhân viên','0976809185','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000082','CN01','Đoàn Đức Hoàng','Quản lý','0984563433','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000083','CN01','Nguyễn Hải Chí','Quản lý','0916590414','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000084','CN01','Phạm Mai Mỹ','Nhân viên','0984312999','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000085','CN01','Đoàn Duy Kim','Quản lý','0933161094','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000086','CN01','Đỗ Phương Lý','Nhân viên','0918562029','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000087','CN01','Đỗ Ngọc Thảo','Nhân viên','0981889978','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000088','CN01','Hồ Lan Nguyên','Nhân viên','0948359694','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000089','CN01','Ngô Thành Hoàng','Quản lý','0955511271','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000090','CN01','Ngô Hoàng Hồng','Quản lý','0943622521','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000091','CN01','Đoàn Anh Khuê','Quản lý','0980328264','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000092','CN01','Đoàn Anh Tâm','Quản lý','0953495947','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000093','CN01','Đinh Văn Sơn','Nhân viên','0917265180','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000094','CN01','Lê Phương Quý','Nhân viên','0987393266','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000095','CN01','Dương Văn Quý','Quản lý','0934682330','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000096','CN01','Đỗ Anh Mỹ','Nhân viên','0944943642','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000097','CN01','Ngô Hoàng Tuấn','Nhân viên','0981969648','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000098','CN01','Đoàn Hải Chí','Quản lý','0957579488','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000099','CN01','Ngô Duy Quý','Nhân viên','0941677039','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000100','CN01','Lê Duy Đức','Quản lý','0964017134','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000101','CN01','Nguyễn Thành Trang','Quản lý','0953315102','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000102','CN01','Đinh Anh Khánh','Quản lý','0913592190','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000103','CN01','Đinh Bảo Kim','Quản lý','0956480698','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000104','CN01','Phạm Ngọc Bích','Nhân viên','0991884538','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000105','CN01','Hồ Lan Quân','Nhân viên','0972957743','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000106','CN01','Đoàn Tùng Kim','Nhân viên','0954450593','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000107','CN01','Lê Duy Phúc','Nhân viên','0974836702','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000108','CN01','Ngô Anh Phúc','Nhân viên','0951816358','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000109','CN01','Đinh Tùng Quý','Nhân viên','0942634068','Nam');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000110','CN01','Ngô Mai Quý','Nhân viên','0979175240','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000111','CN01','Trần Quang Quý','Quản lý','0938306932','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000112','CN01','Ngô Bảo Trang','Quản lý','0995155842','Nữ');
+Insert into CN1.NHANVIEN (MANV,MACN,TENNV,CHUCVU,SDT,GIOITINH) values ('NV000113','CN01','Lê Trung Khuê','Quản lý','0956342398','Nam');
+--------------------------------------------------------
+--  DDL for Index SYS_C007837
+--------------------------------------------------------
+
+  CREATE UNIQUE INDEX "CN1"."SYS_C007837" ON "CN1"."NHANVIEN" ("MANV") 
+  PCTFREE 10 INITRANS 2 MAXTRANS 255 COMPUTE STATISTICS 
+  STORAGE(INITIAL 65536 NEXT 1048576 MINEXTENTS 1 MAXEXTENTS 2147483645
+  PCTINCREASE 0 FREELISTS 1 FREELIST GROUPS 1
+  BUFFER_POOL DEFAULT FLASH_CACHE DEFAULT CELL_FLASH_CACHE DEFAULT)
+  TABLESPACE "USERS" ;
+--------------------------------------------------------
+--  Constraints for Table NHANVIEN
+--------------------------------------------------------
+
+  ALTER TABLE "CN1"."NHANVIEN" ADD PRIMARY KEY ("MANV")
+  USING INDEX PCTFREE 10 INITRANS 2 MAXTRANS 255 COMPUTE STATISTICS 
+  STORAGE(INITIAL 65536 NEXT 1048576 MINEXTENTS 1 MAXEXTENTS 2147483645
+  PCTINCREASE 0 FREELISTS 1 FREELIST GROUPS 1
+  BUFFER_POOL DEFAULT FLASH_CACHE DEFAULT CELL_FLASH_CACHE DEFAULT)
+  TABLESPACE "USERS"  ENABLE;
